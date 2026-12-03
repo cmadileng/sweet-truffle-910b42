@@ -1,4 +1,13 @@
 (function () {
+  // Use the exact, case-sensitive paths of the logo files stored in /image.
+  document.querySelectorAll('img.sidebar-logo').forEach(function (logo) {
+    logo.src = 'image/ch%20logo%2042.png';
+  });
+
+  document.querySelectorAll('img.site-logo, img.page-header-logo').forEach(function (logo) {
+    logo.src = 'image/ch%20logo%204%202.png';
+  });
+
   const menuToggle = document.querySelector('.menu-toggle');
   const mobileNavWrap = document.querySelector('.mobile-nav-wrap');
 
